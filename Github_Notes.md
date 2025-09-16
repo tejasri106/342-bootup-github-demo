@@ -4,7 +4,7 @@ This is a demo during the git session.
 
 ```c++
 int main() {
-printf("%s\n", "hello"
+  stf::cout << "hello" << std:endl;
 }
 ``` 
 ## level 2
